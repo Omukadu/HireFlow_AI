@@ -1,0 +1,22 @@
+import { Router } from "express";
+import auth from "./auth.routes.js";
+import jobs from "./job.routes.js";
+import candidates from "./candidate.routes.js";
+import applications from "./application.routes.js";
+import interviews from "./interview.routes.js";
+import offers from "./offer.routes.js";
+import analytics from "./analytics.routes.js";
+import ai from "./ai.routes.js";
+import misc from "./misc.routes.js";
+
+const r = Router();
+r.use("/auth", auth);
+r.use("/jobs", jobs);
+r.use("/candidates", candidates);
+r.use("/applications", applications);
+r.use("/interviews", interviews);
+r.use("/offers", offers);
+r.use("/analytics", analytics);
+r.use("/ai", ai);
+r.use("/", misc);
+export default r;

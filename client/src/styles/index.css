@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  font-family: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  background: #f8fafc;
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+.dark body { background: #0b1020; color: #e2e8f0; }
+
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  letter-spacing: normal;
+  text-transform: none;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  font-feature-settings: 'liga';
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer components {
+  .card { @apply rounded-xl bg-white border border-slate-200 shadow-micro dark:bg-[#111a33] dark:border-white/10; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 text-sm font-medium transition; }
+  .btn-primary { @apply btn bg-primary text-white hover:bg-primary-600 shadow-micro; }
+  .btn-secondary { @apply btn bg-white border border-slate-200 text-slate-900 hover:bg-slate-100 dark:bg-white/5 dark:border-white/10 dark:text-slate-100 dark:hover:bg-white/10; }
+  .btn-ghost { @apply btn text-slate-500 hover:bg-slate-100 dark:text-slate-300 dark:hover:bg-white/10; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2 text-sm placeholder:text-slate-400 focus:border-primary focus:ring-4 focus:ring-blue-100 outline-none transition dark:bg-white/5 dark:border-white/10 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:ring-blue-900/40; }
+  .label { @apply text-xs font-medium text-slate-500 uppercase tracking-wide dark:text-slate-400; }
+  .badge { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium; }
+  .badge-blue { @apply badge bg-blue-50 text-blue-700 dark:bg-blue-500/15 dark:text-blue-300; }
+  .badge-green { @apply badge bg-emerald-50 text-emerald-700 dark:bg-emerald-500/15 dark:text-emerald-300; }
+  .badge-amber { @apply badge bg-amber-50 text-amber-700 dark:bg-amber-500/15 dark:text-amber-300; }
+  .badge-red { @apply badge bg-rose-50 text-rose-700 dark:bg-rose-500/15 dark:text-rose-300; }
+  .badge-slate { @apply badge bg-slate-100 text-slate-700 dark:bg-white/10 dark:text-slate-300; }
+  .th { @apply text-left text-xs font-semibold uppercase tracking-wide text-slate-500 px-4 py-3 border-b border-slate-200 dark:text-slate-400 dark:border-white/10; }
+  .td { @apply px-4 py-3 text-sm text-slate-700 border-b border-slate-100 dark:text-slate-300 dark:border-white/5; }
+  .page-title { @apply text-2xl font-semibold text-slate-900 dark:text-slate-100; }
+  .muted { @apply text-slate-500 dark:text-slate-400; }
+}
